@@ -507,13 +507,9 @@ body {
     min-height: 200px;
 }
 
-.gallery-item--horizontal {
-    grid-column: 1 / -1;
-    aspect-ratio: 14 / 6;
-}
-
-.gallery-item--vertical {
-    aspect-ratio: 3 / 5;
+.photo-gallery .gallery-item {
+    aspect-ratio: 1;
+    min-height: 0;
 }
 
 .gallery-image {
